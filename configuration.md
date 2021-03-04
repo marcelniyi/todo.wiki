@@ -23,12 +23,15 @@ Responsible for running the react front end and express
 
 # Config social authentication
 
+* Google
+* Facebook
+
 ## Google
-Responsible for authenticate using Google in your Node.js applications.
+Responsible for authentication using Google in your Node.js applications.
 * Create new project in the [Google Developers Console](https://console.developers.google.com/).
 * You will get `CLIENT_ID` and `CLIENT_SECRET` for environment variables
 
 ## Facebook
-Responsible for authenticate using Facebook in your Node.js applications.
+Responsible for authentication using Facebook in your Node.js applications.
 * Create new app in the [Facebook Developers](https://developers.facebook.com/).
 * You will get `FACEBOOK_APP_ID` and `FACEBOOK_APP_SECRET` for environment variables
